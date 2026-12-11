@@ -34,10 +34,11 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView4"
+        app:layout_constraintTop_toBottomOf="@id/exerciseButtons"
         app:layout_constraintVertical_bias="0.493" />
 
     <LinearLayout
+        android:id="@+id/homeImages"
         android:layout_width="410dp"
         android:layout_height="184dp"
         android:orientation="horizontal"
@@ -68,6 +69,53 @@
             android:layout_height="147dp"
             android:layout_weight="1"
             app:srcCompat="@drawable/visualization" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/exerciseButtons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/homeImages">
+
+        <Button
+            android:id="@+id/buttonExercise1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="Abrir ejercicio LinearLayout"
+            android:text="Ejercicio 1" />
+
+        <Button
+            android:id="@+id/buttonExercise2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="Abrir ejercicio RelativeLayout"
+            android:text="Ejercicio 2" />
+
+        <Button
+            android:id="@+id/buttonExercise3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="Abrir ejercicio ConstraintLayout"
+            android:text="Ejercicio 3" />
+
+        <Button
+            android:id="@+id/buttonExercise4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="Abrir ejercicio FrameLayout"
+            android:text="Ejercicio 4" />
+
+        <Button
+            android:id="@+id/buttonExercise5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="Abrir ejercicio GridLayout"
+            android:text="Ejercicio 5" />
     </LinearLayout>
 
     <Button

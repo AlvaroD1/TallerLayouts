@@ -1,6 +1,5 @@
 package com.example.appactividadclase
 
-import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import androidx.activity.enableEdgeToEdge
@@ -14,13 +13,18 @@ class home2 : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_home2)
 
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { view, windowInsets ->
+            val insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars())
+            view.setPadding(insets.left, insets.top, insets.right, insets.bottom)
+            windowInsets
+        }
+
         regresar()
         }
     fun regresar(){
         val btnReturn=findViewById<Button>(R.id.button2)
         btnReturn.setOnClickListener {
-            val regresarH = Intent(this, MainActivity::class.java)
-            startActivity(regresarH)
+            finish()
         }
     }
 }

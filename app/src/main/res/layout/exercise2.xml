@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="24dp"
+    android:background="#E3F2FD"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvEjercicio2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Ejercicio 2: RelativeLayout — Tarjeta de noticia"
+        android:textColor="#212121"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/imgNoticia"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_below="@id/tvEjercicio2"
+        android:contentDescription="Imagen de la noticia"
+        android:scaleType="centerCrop"
+        android:src="@drawable/wembley_stadium_interior" />
+
+    <Button
+        android:id="@+id/btnLeer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/imgNoticia"
+        android:layout_alignParentEnd="true"
+        android:background="#FFFFFF"
+        android:text="Leer más"
+        app:iconTint="#FFFFFF"
+        app:rippleColor="#FAFAFA"
+        app:strokeColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/imgNoticia"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:layout_toStartOf="@id/btnLeer"
+        android:layout_marginStart="12dp"
+        android:text="Estadio de Wembley"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvFecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:layout_toStartOf="@id/btnLeer"
+        android:layout_marginStart="12dp"
+        android:text="11 de diciembre de 2026" />
+
+    <TextView
+        android:id="@+id/tvAutor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvFecha"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:layout_toStartOf="@id/btnLeer"
+        android:layout_marginStart="12dp"
+        android:text="Por: Juan Pablo"
+        android:textStyle="italic" />
+
+</RelativeLayout>
